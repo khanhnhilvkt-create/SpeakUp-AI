@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakUp AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌷 SpeakUp AI</h1>
+
+        <p>
+            Xin chào! Mình là SpeakUp AI – người bạn đồng hành giúp bạn tự tin phát biểu mỗi ngày.
+        </p>
+
+        <input
+            type="text"
+            id="question"
+            placeholder="Ví dụ: Em rất run khi phát biểu..."
+        >
+
+        <button onclick="askBot()">
+            Gửi
+        </button>
+
+        <div id="answer">
+            Câu trả lời sẽ hiện ở đây.
+        </div>
+
+        <hr>
+
+        <h3>📊 Đánh giá mức độ tự tin</h3>
+
+        <p>1. Bạn có thường phát biểu không?</p>
+
+        <select id="q1">
+            <option value="1">Chưa bao giờ</option>
+            <option value="2">Thỉnh thoảng</option>
+            <option value="3">Khá thường xuyên</option>
+            <option value="4">Rất tự tin</option>
+        </select>
+
+        <p>2. Khi đứng trước lớp bạn cảm thấy?</p>
+
+        <select id="q2">
+            <option value="1">Lo lắng</option>
+            <option value="2">Bình thường</option>
+            <option value="3">Tự tin</option>
+        </select>
+
+        <p>3. Bạn có chủ động đặt câu hỏi không?</p>
+
+        <select id="q3">
+            <option value="1">Chưa bao giờ</option>
+            <option value="2">Thỉnh thoảng</option>
+            <option value="3">Thường xuyên</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="showQuizResult()">
+            📊 Xem kết quả
+        </button>
+
+        <p id="quizResult"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
